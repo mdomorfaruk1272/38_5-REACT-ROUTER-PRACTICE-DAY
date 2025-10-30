@@ -1,1 +1,1 @@
-# 38_5-2 setup simple react router with root and no match
+# 38_5-3 create route parameter and read from route parameter
