@@ -1,22 +1,18 @@
-import { useEffect, useState } from 'react'
-import Friend from "./components/Friend/Friend.jsx";
 import './App.css'
+import Home from "./components/Home/Home.jsx";
+import { BrowserRouter, Route, Routes } from "react-router";
+import NoMatch from "./components/NoMatch/NoMatch.jsx";
 
 function App() {
-  const [friends, setFriends] = useState([]);
-  useEffect(()=>{
-      fetch('https://jsonplaceholder.typicode.com/users')
-          .then(res => res.json())
-          .then(data => setFriends(data));
-  }, [])
 
   return (
-   <div>
-       <h1>Friends: {friends.length}</h1>
-       {
-           friends.map(friend => <Friend key={friend.id} friend={friend}></Friend>)
-       }
-   </div>
+      <BrowserRouter>
+          <Routes>
+              <Route path="/home" Component={Home} />
+              <Route exact path="/" Component={Home} />
+              <Route path="*" Component={NoMatch} />
+          </Routes>
+      </BrowserRouter>
   )
 }
 
