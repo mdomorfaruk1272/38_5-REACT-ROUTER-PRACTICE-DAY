@@ -2,6 +2,7 @@ import React from 'react';
 import {useState, useEffect} from 'react';
 import Friend from "../Friend/Friend.jsx";
 
+
 const Home = () =>{
 const [friends, setFriends] = useState([]);
 useEffect(()=>{
@@ -9,6 +10,7 @@ useEffect(()=>{
         .then(res => res.json())
         .then(data => setFriends(data));
 }, [])
+
     return (
         <div>
             <h1>Friends: {friends.length}</h1>

@@ -1,6 +1,6 @@
 import './App.css'
 import Home from "./components/Home/Home.jsx";
-import { BrowserRouter, Route, Routes } from "react-router";
+import { BrowserRouter, Route,  Routes } from "react-router";
 import NoMatch from "./components/NoMatch/NoMatch.jsx";
 import FriendDetail from "./components/FriendDetail/FriendDetail.jsx";
 
